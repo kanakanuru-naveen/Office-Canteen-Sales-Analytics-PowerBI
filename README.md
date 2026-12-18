@@ -8,7 +8,7 @@ Interactive Power BI dashboard analyzing canteen sales, revenue, orders, food it
 An interactive Power BI dashboard developed to analyze office canteen sales data and monitor business performance through key metrics and visualizations.
 
 ## Dashboard Preview
-![Office Canteen Sales Dashboard](<img width="1301" height="723" alt="image" src="https://github.com/user-attachments/assets/e78b5488-28f0-4078-afe7-c04d035a33fa" />)
+<img width="100%" alt="Office Canteen Sales Dashboard" src="https://github.com/user-attachments/assets/e78b5488-28f0-4078-afe7-c04d035a33fa" />
 
 ## Key Performance Indicators
 - Total Revenue
